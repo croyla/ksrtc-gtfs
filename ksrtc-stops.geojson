@@ -23222,6 +23222,108 @@
         "city_id": 1449,
         "source": "default"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.730363,
+          13.436067
+        ]
+      },
+      "properties": {
+        "stop_id": "C548-chikkaballapura",
+        "stop_name": "CHIKKABALLAPURA",
+        "city_name": "CHIKKABALLAPURA",
+        "city_id": 548,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7139,
+          15.3173
+        ]
+      },
+      "properties": {
+        "stop_id": "C59-gowribidanur-bus-stand",
+        "stop_name": "GOWRIBIDANUR BUS STAND",
+        "city_name": "GOWRIBIDANUR",
+        "city_id": 59,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7139,
+          15.3173
+        ]
+      },
+      "properties": {
+        "stop_id": "C5329-taliparamba-bus-stop",
+        "stop_name": "TALIPARAMBA BUS STOP",
+        "city_name": "TALIPARAMBA",
+        "city_id": 5329,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.373281,
+          17.247328
+        ]
+      },
+      "properties": {
+        "stop_id": "C111-lakdikapul",
+        "stop_name": "LAKDIKAPUL",
+        "city_name": "HYDERABAD",
+        "city_id": 111,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.750412,
+          13.046213
+        ]
+      },
+      "properties": {
+        "stop_id": "C368-hebbala-bmtc-bus-stop",
+        "stop_name": "HEBBALA BMTC BUS STOP",
+        "city_name": "BENGALURU",
+        "city_id": 368,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.759606,
+          10.163594
+        ]
+      },
+      "properties": {
+        "stop_id": "C3295-vattala-gundi",
+        "stop_name": "VATTALA GUNDI",
+        "city_name": "VATTALA GUNDI",
+        "city_id": 3295,
+        "source": "default"
+      }
     }
   ]
 }
