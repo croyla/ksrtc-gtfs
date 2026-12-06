@@ -23324,6 +23324,108 @@
         "city_id": 3295,
         "source": "default"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.932063,
+          12.545969
+        ]
+      },
+      "properties": {
+        "stop_id": "C585-mandya",
+        "stop_name": "MANDYA",
+        "city_name": "MANDYA",
+        "city_id": 585,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.066509,
+          12.613209
+        ]
+      },
+      "properties": {
+        "stop_id": "C2638-maddur",
+        "stop_name": "MADDUR",
+        "city_name": "MADDUR",
+        "city_id": 2638,
+        "source": "estimate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.286829,
+          12.728938
+        ]
+      },
+      "properties": {
+        "stop_id": "C599-ramanagara",
+        "stop_name": "RAMANAGARA",
+        "city_name": "RAMANAGARA",
+        "city_id": 599,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7139,
+          15.3173
+        ]
+      },
+      "properties": {
+        "stop_id": "C3121-gopichettipalya-bus-stand",
+        "stop_name": "GOPICHETTIPALYA BUS STAND",
+        "city_name": "GOPICHETTIPALYA",
+        "city_id": 3121,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.967037,
+          11.014074
+        ]
+      },
+      "properties": {
+        "stop_id": "C3077-sathyamangalam",
+        "stop_name": "SATHYAMANGALAM",
+        "city_name": "COIMBATORE",
+        "city_id": 3077,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.967037,
+          11.014074
+        ]
+      },
+      "properties": {
+        "stop_id": "C3077-coimbatore",
+        "stop_name": "COIMBATORE",
+        "city_name": "COIMBATORE",
+        "city_id": 3077,
+        "source": "default"
+      }
     }
   ]
 }
