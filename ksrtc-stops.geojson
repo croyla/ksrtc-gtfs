@@ -23426,6 +23426,23 @@
         "city_id": 3077,
         "source": "default"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7139,
+          15.3173
+        ]
+      },
+      "properties": {
+        "stop_id": "C924-ramnagar-bus-stand",
+        "stop_name": "RAMNAGAR BUS STAND",
+        "city_name": "RAMNAGAR",
+        "city_id": 924,
+        "source": "default"
+      }
     }
   ]
 }
