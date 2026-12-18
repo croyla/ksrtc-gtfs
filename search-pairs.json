@@ -1,7 +1,7 @@
 {
   "source": "https://www.abhibus.com/ksrtc-karnataka-bus-routes",
   "scraped_pairs_total": 1070,
-  "matched_count": 7664,
+  "matched_count": 7717,
   "unmatched_count": 43,
   "pairs": [
     {
@@ -76641,6 +76641,536 @@
       "to_name": "Shankarnarayana",
       "from_matched_name": "Thekkatte",
       "to_matched_name": "Shankarnarayana",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 30,
+      "to_city_id": 230,
+      "from_name": "Mangaluru",
+      "to_name": "Mudagal",
+      "from_matched_name": "Mangaluru",
+      "to_matched_name": "Mudagal",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 57,
+      "to_city_id": 579,
+      "from_name": "Gangavathi",
+      "to_name": "Haveri",
+      "from_matched_name": "Gangavathi",
+      "to_matched_name": "Haveri",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 77,
+      "to_city_id": 607,
+      "from_name": "Molakalmur",
+      "to_name": "Tumkur",
+      "from_matched_name": "Molakalmur",
+      "to_matched_name": "Tumkur",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 110,
+      "to_city_id": 450,
+      "from_name": "Murdeshwara",
+      "to_name": "Belgaum",
+      "from_matched_name": "Murdeshwara",
+      "to_matched_name": "Belgaum",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 110,
+      "to_city_id": 567,
+      "from_name": "Murdeshwara",
+      "to_name": "Dharwad",
+      "from_matched_name": "Murdeshwara",
+      "to_matched_name": "Dharwad",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 116,
+      "to_city_id": 563,
+      "from_name": "Mundaragi",
+      "to_name": "Davanagere",
+      "from_matched_name": "Mundaragi",
+      "to_matched_name": "Davanagere",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 354,
+      "to_city_id": 607,
+      "from_name": "Rayadurga",
+      "to_name": "Tumkur",
+      "from_matched_name": "Rayadurga",
+      "to_matched_name": "Tumkur",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 368,
+      "to_city_id": 1590,
+      "from_name": "Bengaluru",
+      "to_name": "Kondasagara",
+      "from_matched_name": "Bengaluru",
+      "to_matched_name": "Kondasagara",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 450,
+      "to_city_id": 110,
+      "from_name": "Belgaum",
+      "to_name": "Murdeshwara",
+      "from_matched_name": "Belgaum",
+      "to_matched_name": "Murdeshwara",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 450,
+      "to_city_id": 2198,
+      "from_name": "Belgaum",
+      "to_name": "Venoor",
+      "from_matched_name": "Belgaum",
+      "to_matched_name": "Venoor",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 453,
+      "to_city_id": 57,
+      "from_name": "Vijayapura",
+      "to_name": "Gangavathi",
+      "from_matched_name": "Vijayapura",
+      "to_matched_name": "Gangavathi",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 453,
+      "to_city_id": 1365,
+      "from_name": "Vijayapura",
+      "to_name": "Sindhanur",
+      "from_matched_name": "Vijayapura",
+      "to_matched_name": "Sindhanur",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 549,
+      "to_city_id": 864,
+      "from_name": "Indi",
+      "to_name": "Hunagund",
+      "from_matched_name": "Indi",
+      "to_matched_name": "Hunagund",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 549,
+      "to_city_id": 1152,
+      "from_name": "Indi",
+      "to_name": "Alamatti",
+      "from_matched_name": "Indi",
+      "to_matched_name": "Alamatti",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 549,
+      "to_city_id": 1245,
+      "from_name": "Indi",
+      "to_name": "Ilkal",
+      "from_matched_name": "Indi",
+      "to_matched_name": "Ilkal",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 567,
+      "to_city_id": 110,
+      "from_name": "Dharwad",
+      "to_name": "Murdeshwara",
+      "from_matched_name": "Dharwad",
+      "to_matched_name": "Murdeshwara",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 567,
+      "to_city_id": 2198,
+      "from_name": "Dharwad",
+      "to_name": "Venoor",
+      "from_matched_name": "Dharwad",
+      "to_matched_name": "Venoor",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 574,
+      "to_city_id": 1077,
+      "from_name": "Hassan",
+      "to_name": "Hosadurga",
+      "from_matched_name": "Hassan",
+      "to_matched_name": "Hosadurga",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 574,
+      "to_city_id": 2502,
+      "from_name": "Hassan",
+      "to_name": "Lingasugur",
+      "from_matched_name": "Hassan",
+      "to_matched_name": "Lingasugur",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 576,
+      "to_city_id": 1449,
+      "from_name": "Hospet",
+      "to_name": "Sira",
+      "from_matched_name": "Hospet",
+      "to_matched_name": "Sira",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 579,
+      "to_city_id": 57,
+      "from_name": "Haveri",
+      "to_name": "Gangavathi",
+      "from_matched_name": "Haveri",
+      "to_matched_name": "Gangavathi",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 817,
+      "to_city_id": 132,
+      "from_name": "Haliyal",
+      "to_name": "Hubli",
+      "from_matched_name": "Haliyal",
+      "to_matched_name": "Hubli",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 817,
+      "to_city_id": 567,
+      "from_name": "Haliyal",
+      "to_name": "Dharwad",
+      "from_matched_name": "Haliyal",
+      "to_matched_name": "Dharwad",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 972,
+      "to_city_id": 2938,
+      "from_name": "Ankola",
+      "to_name": "Gokarna",
+      "from_matched_name": "Ankola",
+      "to_matched_name": "Gokarna",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1059,
+      "to_city_id": 1077,
+      "from_name": "Arasikere",
+      "to_name": "Hosadurga",
+      "from_matched_name": "Arasikere",
+      "to_matched_name": "Hosadurga",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1059,
+      "to_city_id": 2502,
+      "from_name": "Arasikere",
+      "to_name": "Lingasugur",
+      "from_matched_name": "Arasikere",
+      "to_matched_name": "Lingasugur",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1063,
+      "to_city_id": 2325,
+      "from_name": "Harapanahalli",
+      "to_name": "Chitradurga",
+      "from_matched_name": "Harapanahalli",
+      "to_matched_name": "Chitradurga",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1077,
+      "to_city_id": 2502,
+      "from_name": "Hosadurga",
+      "to_name": "Lingasugur",
+      "from_matched_name": "Hosadurga",
+      "to_matched_name": "Lingasugur",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1567,
+      "to_city_id": 607,
+      "from_name": "Kondalhally",
+      "to_name": "Tumkur",
+      "from_matched_name": "Kondalhally",
+      "to_matched_name": "Tumkur",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1567,
+      "to_city_id": 2561,
+      "from_name": "Kondalhally",
+      "to_name": "Challakere",
+      "from_matched_name": "Kondalhally",
+      "to_matched_name": "Challakere",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1575,
+      "to_city_id": 1449,
+      "from_name": "Kudlagi",
+      "to_name": "Sira",
+      "from_matched_name": "Kudlagi",
+      "to_matched_name": "Sira",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1590,
+      "to_city_id": 368,
+      "from_name": "Kondasagara",
+      "to_name": "Bengaluru",
+      "from_matched_name": "Kondasagara",
+      "to_matched_name": "Bengaluru",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1717,
+      "to_city_id": 368,
+      "from_name": "B.g.kere",
+      "to_name": "Bengaluru",
+      "from_matched_name": "B.g.kere",
+      "to_matched_name": "Bengaluru",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1836,
+      "to_city_id": 3167,
+      "from_name": "Kukanoor",
+      "to_name": "Ginagera",
+      "from_matched_name": "Kukanoor",
+      "to_matched_name": "Ginagera",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1849,
+      "to_city_id": 1588,
+      "from_name": "Kukkesubramanya",
+      "to_name": "Kadur",
+      "from_matched_name": "Kukkesubramanya",
+      "to_matched_name": "Kadur",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 1849,
+      "to_city_id": 2016,
+      "from_name": "Kukkesubramanya",
+      "to_name": "Birur",
+      "from_matched_name": "Kukkesubramanya",
+      "to_matched_name": "Birur",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2075,
+      "to_city_id": 230,
+      "from_name": "Udupi",
+      "to_name": "Mudagal",
+      "from_matched_name": "Udupi",
+      "to_matched_name": "Mudagal",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2106,
+      "to_city_id": 110,
+      "from_name": "Ujire",
+      "to_name": "Murdeshwara",
+      "from_matched_name": "Ujire",
+      "to_matched_name": "Murdeshwara",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2106,
+      "to_city_id": 1624,
+      "from_name": "Ujire",
+      "to_name": "Byndoor",
+      "from_matched_name": "Ujire",
+      "to_matched_name": "Byndoor",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2106,
+      "to_city_id": 1696,
+      "from_name": "Ujire",
+      "to_name": "Bhatkal",
+      "from_matched_name": "Ujire",
+      "to_matched_name": "Bhatkal",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2336,
+      "to_city_id": 230,
+      "from_name": "Kundapura",
+      "to_name": "Mudagal",
+      "from_matched_name": "Kundapura",
+      "to_matched_name": "Mudagal",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2417,
+      "to_city_id": 3167,
+      "from_name": "Yelburga",
+      "to_name": "Ginagera",
+      "from_matched_name": "Yelburga",
+      "to_matched_name": "Ginagera",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2463,
+      "to_city_id": 2930,
+      "from_name": "Karwar",
+      "to_name": "Dasanakoppa",
+      "from_matched_name": "Karwar",
+      "to_matched_name": "Dasanakoppa",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2463,
+      "to_city_id": 2938,
+      "from_name": "Karwar",
+      "to_name": "Gokarna",
+      "from_matched_name": "Karwar",
+      "to_matched_name": "Gokarna",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2561,
+      "to_city_id": 1567,
+      "from_name": "Challakere",
+      "to_name": "Kondalhally",
+      "from_matched_name": "Challakere",
+      "to_matched_name": "Kondalhally",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2622,
+      "to_city_id": 110,
+      "from_name": "Mudabidre",
+      "to_name": "Murdeshwara",
+      "from_matched_name": "Mudabidre",
+      "to_matched_name": "Murdeshwara",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2630,
+      "to_city_id": 817,
+      "from_name": "Dandeli",
+      "to_name": "Haliyal",
+      "from_matched_name": "Dandeli",
+      "to_matched_name": "Haliyal",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 2647,
+      "to_city_id": 2276,
+      "from_name": "Kanhangad",
+      "to_name": "Virajpet",
+      "from_matched_name": "Kanhangad",
+      "to_matched_name": "Virajpet",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 3091,
+      "to_city_id": 110,
+      "from_name": "Dharmastala",
+      "to_name": "Murdeshwara",
+      "from_matched_name": "Dharmastala",
+      "to_matched_name": "Murdeshwara",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 3091,
+      "to_city_id": 1624,
+      "from_name": "Dharmastala",
+      "to_name": "Byndoor",
+      "from_matched_name": "Dharmastala",
+      "to_matched_name": "Byndoor",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 3091,
+      "to_city_id": 1696,
+      "from_name": "Dharmastala",
+      "to_name": "Bhatkal",
+      "from_matched_name": "Dharmastala",
+      "to_matched_name": "Bhatkal",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 4885,
+      "to_city_id": 2336,
+      "from_name": "Yenpoya",
+      "to_name": "Kundapura",
+      "from_matched_name": "Yenpoya",
+      "to_matched_name": "Kundapura",
+      "from_match_method": "ksrtc-discovered",
+      "to_match_method": "ksrtc-discovered"
+    },
+    {
+      "from_city_id": 5119,
+      "to_city_id": 607,
+      "from_name": "Hirehalli",
+      "to_name": "Tumkur",
+      "from_matched_name": "Hirehalli",
+      "to_matched_name": "Tumkur",
       "from_match_method": "ksrtc-discovered",
       "to_match_method": "ksrtc-discovered"
     }

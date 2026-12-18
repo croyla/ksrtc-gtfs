@@ -23443,6 +23443,91 @@
         "city_id": 924,
         "source": "default"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0013261,
+          13.7247567
+        ]
+      },
+      "properties": {
+        "stop_id": "C810-ajjampura-bus-stand",
+        "stop_name": "AJJAMPURA BUS STAND",
+        "city_name": "AJJAMPURA",
+        "city_id": 810,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7139,
+          15.3173
+        ]
+      },
+      "properties": {
+        "stop_id": "C1303-baada",
+        "stop_name": "BAADA",
+        "city_name": "BAADA",
+        "city_id": 1303,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9324524,
+          14.0559901
+        ]
+      },
+      "properties": {
+        "stop_id": "C1564-santebennur",
+        "stop_name": "SANTEBENNUR",
+        "city_name": "SANTEBENNUR",
+        "city_id": 1564,
+        "source": "estimate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7139,
+          15.3173
+        ]
+      },
+      "properties": {
+        "stop_id": "C3023-vishalgad",
+        "stop_name": "VISHALGAD",
+        "city_name": "VISHALGAD",
+        "city_id": 3023,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.989397,
+          14.456813
+        ]
+      },
+      "properties": {
+        "stop_id": "C253-nellore",
+        "stop_name": "NELLORE",
+        "city_name": "NELLORE",
+        "city_id": 253,
+        "source": "estimate"
+      }
     }
   ]
 }
