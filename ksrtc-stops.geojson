@@ -23528,6 +23528,74 @@
         "city_id": 253,
         "source": "estimate"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.995838,
+          16.748
+        ]
+      },
+      "properties": {
+        "stop_id": "C210-mahbubnagar-bus-stand",
+        "stop_name": "MAHBUBNAGAR BUS STAND",
+        "city_name": "MAHBUBNAGAR",
+        "city_id": 210,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.204771,
+          17.067514
+        ]
+      },
+      "properties": {
+        "stop_id": "C358-shadnagar-bus-stand",
+        "stop_name": "SHADNAGAR BUS STAND",
+        "city_name": "SHADNAGAR",
+        "city_id": 358,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.910957,
+          13.921036
+        ]
+      },
+      "properties": {
+        "stop_id": "C439-nittur-kollur",
+        "stop_name": "NITTUR KOLLUR",
+        "city_name": "NITTUR KOLLUR",
+        "city_id": 439,
+        "source": "default"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.848241,
+          14.69684
+        ]
+      },
+      "properties": {
+        "stop_id": "C354-rayadurga",
+        "stop_name": "RAYADURGA",
+        "city_name": "RAYADURGA",
+        "city_id": 354,
+        "source": "estimate"
+      }
     }
   ]
 }
